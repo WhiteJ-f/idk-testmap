@@ -61,7 +61,7 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _Alpha: 1
+    - _Alpha: 0
     - _BumpScale: 1
     - _CullMode: 1
     - _Cutoff: 0.5
@@ -85,4 +85,3 @@ Material:
     - _MainColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
     - _TransparentColor: {r: 0.21, g: 0.21, b: 0.21, a: 0.5}
   m_BuildTextureStacks: []
-  m_AllowLocking: 1
